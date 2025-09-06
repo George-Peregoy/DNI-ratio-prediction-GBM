@@ -1,0 +1,4 @@
+pandas>=2.2.3          # For processing and exporting raw data to csv
+numpy>=2.0.2           # For numerical computation in GBM
+requests>=2.32.3       # For API calls
+python-dotenv>=1.1.1   # For loading API key from .env
